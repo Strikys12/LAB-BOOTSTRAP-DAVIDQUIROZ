@@ -1,0 +1,18 @@
+.navbar{
+    background-color: #4CAF50;
+}
+
+.boton-explorar{
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+}
+
+.boton-explorar:hover{
+    background-color: #689F38;
+    color: white;
+}
+
+.logo-hero{
+    max-width: 350px;
+}
